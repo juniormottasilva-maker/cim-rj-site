@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Criar nova senha · CIM-RJ</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="/style.css?v=2">
+<style>body{background:var(--ink);color:var(--paper);font-family:'Inter',sans-serif;line-height:1.5;}</style>
+</head>
+<body>
+<div id="gate">
+  <div class="gate-box">
+    <div class="stamp">Nova senha</div>
+    <h1>CIM-RJ · Assinantes</h1>
+    <p id="txt">Crie uma senha com pelo menos 10 caracteres.</p>
+    <form id="f">
+      <input type="password" id="s1" placeholder="Nova senha" autocomplete="new-password" minlength="10" maxlength="72" required>
+      <input type="password" id="s2" placeholder="Repita a senha" autocomplete="new-password" minlength="10" maxlength="72" required>
+      <button id="b" type="submit">Salvar senha</button>
+    </form>
+    <div class="gate-error" id="err" role="alert"></div>
+    <div class="foot"><a href="/area-restrita">Ir para o login</a></div>
+  </div>
+</div>
+<script src="/nova-senha.js"></script>
+</body>
+</html>
