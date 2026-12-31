@@ -22,7 +22,7 @@
     var lista = el("div", "ao-vivo-lista");
     itens.slice(0, 5).forEach(function (i) {
       var a = el("a", "ao-vivo-item"); a.href = i.link; a.target = "_blank"; a.rel = "noopener";
-      a.append(el("span", "", frase(i.objeto).slice(0, 140)),
+      a.append(el("span", "", (function (s) { return s.length > 140 ? s.slice(0, 140).replace(/\s\S*$/, "") + "…" : s; })(frase(i.objeto))),
         el("span", "mono", (i.valor ? reais(i.valor) : "Valor não informado") + " · fecha " + new Date(i.prazo + "-03:00").toLocaleDateString("pt-BR", { timeZone: FUSO })));
       lista.append(a);
     });
