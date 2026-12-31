@@ -321,3 +321,36 @@ footer{
 .gate-simple .box h1{font-family:'Fraunces',serif;font-weight:600;font-size:24px;margin-bottom:12px;}
 .gate-simple .box p{color:var(--muted);font-size:14.5px;margin-bottom:24px;}
 .gate-simple .box .back{display:inline-block;}
+
+/* Tela de login do conteúdo de assinante (acesso.js) */
+  /* ===== gate ===== */
+  #gate{
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(ellipse 900px 500px at 50% -10%, rgba(184,134,59,.14), transparent 60%), var(--ink);
+    padding:24px;
+  }
+  #gate .gate-box{
+    max-width:400px;width:100%;border:1px solid var(--line);background:var(--deep);
+    border-radius:6px;padding:40px 32px;text-align:center;
+  }
+  #gate .gate-box .stamp{
+    display:inline-flex;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--brass-bright);border:1px solid var(--brass);
+    padding:6px 12px;border-radius:2px;margin-bottom:20px;
+  }
+  #gate .gate-box h1{font-family:'Fraunces',serif;font-weight:600;font-size:24px;margin-bottom:10px;}
+  #gate .gate-box p{color:var(--muted);font-size:14px;margin-bottom:24px;}
+  #gate .gate-box input{
+    width:100%;padding:14px 16px;border-radius:3px;border:1px solid var(--line);
+    background:var(--ink);color:var(--paper);font-size:15px;margin-bottom:12px;
+    font-family:'IBM Plex Mono',monospace;
+  }
+  #gate .gate-box input:focus{outline:none;border-color:var(--brass);}
+  #gate .gate-box button{
+    width:100%;padding:14px;border:none;border-radius:3px;background:var(--brass-bright);
+    color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;
+  }
+  #gate .gate-box button:hover{background:var(--brass);}
+  .gate-error{color:#e0663f;font-size:13px;margin-top:12px;display:none;font-family:'IBM Plex Mono',monospace;}
+  #gate .gate-box .foot{margin-top:24px;font-size:12.5px;color:var(--muted);}
+
