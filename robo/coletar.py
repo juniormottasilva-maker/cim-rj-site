@@ -3,7 +3,7 @@
 Só usa fontes oficiais e gratuitas. Regra de ouro: erro não é zero. Se uma cidade
 falhar, mantém o último dado bom dela e marca "consultado": false.
 """
-import json, sys, time, unicodedata, urllib.parse, urllib.request
+import json, re, sys, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -25,13 +25,16 @@ CIDADES = [
 ]
 # A primeira categoria que combinar vale. É uma triagem por palavras, não análise.
 CATEGORIAS = [
-    ("Obras e engenharia", "obra construcao pavimenta engenharia reforma infraestrutura anel viario drenagem edifica recapeamento urbaniza"),
-    ("Saúde", "saude hospital medicament medico odonto exame cirurg enfermagem dieta sonda ambulanc laborator farmac curativ seringa fralda"),
-    ("Alimentação", "aliment merenda cesta basica generos carne hortifruti refeic lanche acafrao achocolatado bolo agua mineral pao"),
-    ("Educação", "escolar escola educac creche didatic pedagogic uniforme ensino"),
-    ("Tecnologia", "software sistema informatica notebook computador internet monitor nuvem telefon impressora tecnologia"),
-    ("Eventos e cultura", "evento show trio eletrico palco cultura festa som ilumina carnaval artistic"),
-    ("Veículos e transporte", "veiculo transporte combustivel pneu onibus frota caminhao locacao de maquina"),
+    ("Obras e engenharia", "obra, construcao, pavimenta, engenharia, reforma, infraestrutura, anel viario, drenagem, recapeamento, urbaniza"),
+    ("Alimentação", "genero alimenticio, generos alimenticios, generos a, merenda, cesta basica, cestas basicas, hortifruti, refeico, lanche, achocolatado, bolo, agua mineral, aliment"),
+    ("Saúde", "saude, hospital, medicament, medico, odonto, exame, cirurg, enfermagem, dieta, ambulancia, laborator, farmac, teste rapido, testes rapidos, funerario, protetor solar"),
+    ("Tecnologia", "software, sistema integrado, informatica, notebook, computador, internet, monitores, nuvem, impressora, tecnolog, digital"),
+    ("Veículos e transporte", "veiculo, transporte, combustive, pneu, onibus, caminhao, motocicleta"),
+    ("Eventos e cultura", "evento, show, trio eletrico, palco, cultura, carnaval, artistic, festiv"),
+    ("Educação", "escolar, escolares, escola, educac, creche, didatic, pedagogic, ensino, esporte"),
+    ("Equipamentos e mobiliário", "mobiliario, eletrodomestic, equipamento, bebedouro, ar condicionado, material permanente, materiais permanentes, eletronicos"),
+    ("Materiais e uniformes", "uniforme, fardamento, material de, materiais de, cama, placa, artigos"),
+    ("Serviços", "servico, credenciamento, contratacao, locacao, prospeccao, parceria"),
 ]
 
 
@@ -64,9 +67,9 @@ def gravar(nome, dados):
 
 
 def categoria(texto):
-    limpo = " " + unicodedata.normalize("NFD", texto.lower()).encode("ascii", "ignore").decode()
+    limpo = " " + re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFD", texto.lower()).encode("ascii", "ignore").decode())
     for nome, palavras in CATEGORIAS:
-        if any(" " + p in limpo for p in palavras.split()):
+        if any(" " + p in limpo for p in palavras.split(", ")):
             return nome
     return "Outros"
 
@@ -90,7 +93,7 @@ def cidade(nome, codigo, regiao):
             # a lista de "abertas" traz itens revogados e suspensos misturados
             if c.get("situacaoCompraNome") != "Divulgada no PNCP" or not c.get("dataEncerramentoProposta"):
                 continue
-            objeto = " ".join((c.get("objetoCompra") or "").split())
+            objeto = re.sub(r"^\[[^\]]+\]\s*-?\s*", "", " ".join((c.get("objetoCompra") or "").split())).strip(" :-“”\"")
             o = c["orgaoEntidade"]
             itens.append({
                 "id": c["numeroControlePNCP"], "cidade": nome, "regiao": regiao, "objeto": objeto,
@@ -118,6 +121,11 @@ def licitacoes():
             print(f"  NÃO CONSULTADO: {e}", file=sys.stderr)
             novos = [i for i in antes.get("itens", []) if i["cidade"] == nome and aberta(i)]
             ok, quando = False, status_antes.get(nome, {}).get("ultima_consulta")
+        unicos = {}  # o mesmo edital às vezes é publicado duas vezes
+        for i in novos:
+            chave = (i["valor"], i["prazo"], unicodedata.normalize("NFD", i["objeto"].lower()).encode("ascii", "ignore")[:60])
+            unicos.setdefault(chave, i)
+        novos = list(unicos.values())
         itens.update({i["id"]: i for i in novos})
         cidades.append({"nome": nome, "regiao": regiao, "consultado": ok, "ultima_consulta": quando, "abertas": len(novos)})
         time.sleep(1)
