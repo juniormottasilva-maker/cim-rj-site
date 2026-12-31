@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cim-rj-site.netlify.app/radar-ao-vivo</loc><changefreq>daily</changefreq></url>
-  <url><loc>https://cim-rj-site.netlify.app/</loc><lastmod>2026-07-07</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/sobre</loc><lastmod>2026-07-04</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/privacidade</loc><lastmod>2026-07-04</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/termos</loc><lastmod>2026-07-04</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/boletim</loc><lastmod>2026-07-04</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/indicadores</loc><lastmod>2026-07-06</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/indicadores</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/leitura-aberta</loc><lastmod>2026-07-06</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/radares</loc><lastmod>2026-07-04</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/radar-agronegocio</loc><lastmod>2026-07-06</lastmod></url>
@@ -23,20 +23,20 @@
   <url><loc>https://cim-rj-site.netlify.app/radar-petroleo</loc><lastmod>2026-07-06</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/radar-saude</loc><lastmod>2026-07-04</lastmod></url>
   <url><loc>https://cim-rj-site.netlify.app/radar-turismo</loc><lastmod>2026-07-04</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/aperibe.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/bom-jesus-do-itabapoana.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/cambuci.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/campos-dos-goytacazes.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/carapebus.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/cardoso-moreira.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/conceicao-de-macabu.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/itaperuna.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/macae.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/miracema.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/quissama.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/santo-antonio-de-padua.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/sao-fidelis.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/sao-francisco-de-itabapoana.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/sao-joao-da-barra.html</loc><lastmod>2026-07-08</lastmod></url>
-  <url><loc>https://cim-rj-site.netlify.app/municipios/varre-sai.html</loc><lastmod>2026-07-08</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/aperibe.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/bom-jesus-do-itabapoana.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/cambuci.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/campos-dos-goytacazes.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/carapebus.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/cardoso-moreira.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/conceicao-de-macabu.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/itaperuna.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/macae.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/miracema.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/quissama.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/santo-antonio-de-padua.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/sao-fidelis.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/sao-francisco-de-itabapoana.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/sao-joao-da-barra.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://cim-rj-site.netlify.app/municipios/varre-sai.html</loc><lastmod>2026-12-31</lastmod></url>
 </urlset>

@@ -181,107 +181,127 @@
   footer{padding:40px 0;}
   footer .row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
   footer p{font-size:12.5px;color:var(--muted);font-family:'IBM Plex Mono',monospace;}
+
+  /* ===== Visual 2027: painel ao vivo e cartões ===== */
+  header .row{gap:20px;}
+  header nav{gap:24px;white-space:nowrap;}
+  .head-actions{display:flex;align-items:center;gap:12px;}
+  .cta-line{background:none!important;border:1px solid var(--brass);color:var(--brass-bright)!important;white-space:nowrap;}
+  @media (max-width:980px){ header nav{display:none;} }
+  @media (max-width:560px){ #cim-busca-global{display:none;} }
+  .hero{padding:80px 0 72px;}
+  .hero-cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:56px;align-items:center;}
+  @media (max-width:900px){ .hero-cols{grid-template-columns:1fr;gap:40px;} }
+  .painel{background:rgba(20,29,24,.92);border:1px solid rgba(217,167,85,.35);border-radius:6px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.35);}
+  .painel-topo{display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:18px;}
+  .painel .vivo{color:var(--green);}
+  .painel .vivo::before{content:"●";margin-right:6px;animation:pulse 2s infinite;}
+  .painel-grade{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);}
+  .painel-grade div{background:var(--deep);padding:16px;}
+  .painel-grade b{display:block;font-family:'Fraunces',serif;font-size:28px;font-weight:600;line-height:1.1;}
+  .painel-grade span{font-size:12.5px;color:var(--muted);}
+  .painel-ind{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;}
+  .painel-ind div{border:1px solid var(--line);border-radius:3px;padding:10px 12px;}
+  .painel-ind span{display:block;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+  .painel-ind b{font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:600;}
+  .painel-link{display:block;margin-top:18px;color:var(--brass-bright);text-decoration:none;font-weight:600;font-size:14.5px;}
+  .painel-nota{margin-top:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--muted);}
+  #radar-ao-vivo-home{padding:72px 0;}
+  .op-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;}
+  @media (max-width:900px){ .op-grade{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){ .op-grade{grid-template-columns:1fr;} }
+  .op{display:flex;flex-direction:column;gap:10px;background:var(--deep);border:1px solid var(--line);border-radius:4px;padding:20px;text-decoration:none;color:var(--paper);transition:border-color .15s ease, transform .15s ease;}
+  .op:hover{border-color:var(--brass);transform:translateY(-2px);}
+  .op-onde{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-bright);}
+  .op-obj{font-size:15px;line-height:1.45;flex:1;}
+  .op-rodape{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);}
+  .dossier-row .valor{color:var(--paper);white-space:nowrap;margin-left:16px;}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap row">
-    <div class="logo">CIM<span>-RJ</span></div>
+    <a class="logo" href="/" style="text-decoration:none;white-space:nowrap;">CIM<span>-RJ</span></a>
     <nav>
-      <div class="dropdown" style="position:relative;display:inline-block;">
-        <a href="#" onclick="return toggleDropdown(event)" style="display:inline-flex;align-items:center;gap:4px;">Conteúdo <span style="font-size:10px;">▾</span></a>
-        <div id="dropdownMenu" style="display:none;position:absolute;top:100%;left:0;background:var(--deep);border:1px solid var(--line);border-radius:4px;min-width:160px;z-index:50;padding:6px 0;margin-top:8px;">
-          <a href="/sobre" style="display:block;padding:10px 16px;white-space:nowrap;">Sobre</a>
-          <a href="/leitura-aberta" style="display:block;padding:10px 16px;white-space:nowrap;">Leitura Aberta</a>
-          <a href="/boletim" style="display:block;padding:10px 16px;white-space:nowrap;">Boletim</a>
-          <a href="/indicadores" style="display:block;padding:10px 16px;white-space:nowrap;">Indicadores</a>
-        </div>
-      </div>
       <a href="/radar-ao-vivo">Radar ao vivo</a>
       <a href="/radares">Radares</a>
-      <a href="#amostra">Amostra</a>
+      <a href="/indicadores">Indicadores</a>
+      <div class="dropdown" style="position:relative;display:inline-block;">
+        <a href="#" onclick="return toggleDropdown(event)" style="display:inline-flex;align-items:center;gap:4px;">Conteúdo <span style="font-size:10px;">▾</span></a>
+        <div id="dropdownMenu" style="display:none;position:absolute;top:100%;left:0;background:var(--deep);border:1px solid var(--line);border-radius:4px;min-width:170px;z-index:50;padding:6px 0;margin-top:8px;">
+          <a href="/sobre" style="display:block;padding:10px 16px;white-space:nowrap;">Sobre o CIM-RJ</a>
+          <a href="/leitura-aberta" style="display:block;padding:10px 16px;white-space:nowrap;">Leitura aberta</a>
+          <a href="/boletim" style="display:block;padding:10px 16px;white-space:nowrap;">Boletim</a>
+          <a href="/guia-licitacoes" style="display:block;padding:10px 16px;white-space:nowrap;">Guia de licitações</a>
+        </div>
+      </div>
       <a href="#assinar">Assinatura</a>
-      <a href="#faq">Perguntas</a>
     </nav>
-    <div id="cim-busca-global" style="margin-right:14px;"></div>
-    <a class="cta-mini" href="/area-restrita" style="background:none;border:1px solid var(--brass);color:var(--brass-bright);margin-right:10px;">🔒 ÁREA DO ASSINANTE</a>
-    <a class="cta-mini" href="#assinar">ASSINATURA</a>
+    <div class="head-actions">
+      <div id="cim-busca-global"></div>
+      <a class="cta-mini cta-line" href="/area-restrita">Área do assinante</a>
+    </div>
   </div>
 </header>
 
 <div class="ticker-wrap">
   <div class="wrap">
-    <div class="ticker">
-      <span><b>PORTO DO AÇU</b> · 40% do petróleo exportado do Brasil</span>
-      <span><b>NORTE FLUMINENSE</b> · 4ª maior economia do estado — Firjan</span>
-      <span><b>OFFSHORE MACAÉ</b> · demanda por fornecedores em alta</span>
-      <span><b>NOROESTE FL</b> · R$544M em obras de infraestrutura em curso</span>
-      <span><b>PORTO DO AÇU</b> · 40% do petróleo exportado do Brasil</span>
-      <span><b>NORTE FLUMINENSE</b> · 4ª maior economia do estado — Firjan</span>
-      <span><b>OFFSHORE MACAÉ</b> · demanda por fornecedores em alta</span>
-      <span><b>NOROESTE FL</b> · R$544M em obras de infraestrutura em curso</span>
+    <div class="ticker" id="faixa">
+      <span><b>RADAR AO VIVO</b> · licitações abertas nas 22 cidades, atualizadas todo dia</span>
+      <span><b>FONTES OFICIAIS</b> · Portal Nacional de Contratações Públicas e Banco Central</span>
+      <span><b>RADAR AO VIVO</b> · licitações abertas nas 22 cidades, atualizadas todo dia</span>
+      <span><b>FONTES OFICIAIS</b> · Portal Nacional de Contratações Públicas e Banco Central</span>
     </div>
   </div>
 </div>
 
 <section class="hero">
   <div class="hero-grid"></div>
-  <div class="wrap" style="position:relative;">
-    <div class="stamp">Briefing confidencial · edição semanal</div>
-    <h1>O que move a economia do <em>Norte e Noroeste Fluminense</em>, antes de virar manchete.</h1>
-    <p class="lead">Um briefing semanal direto, sem enrolação, para quem decide: prefeitos, secretários, empresários e executivos que precisam saber onde o dinheiro e o poder estão se movendo na região — antes dos concorrentes.</p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="#assinar">Quero acesso semanal →</a>
-      <a class="btn-ghost" href="#amostra">Ver uma amostra</a>
+  <div class="wrap hero-cols" style="position:relative;">
+    <div>
+      <div class="stamp">Inteligência de mercado · atualização diária</div>
+      <h1>O que move a economia do <em>Norte e Noroeste Fluminense</em>, antes de virar manchete.</h1>
+      <p class="lead">Licitações, indicadores e sinais das 22 cidades da região, lidos direto das fontes oficiais, para empresários, gestores públicos e executivos que precisam decidir antes dos concorrentes.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="/radar-ao-vivo">Ver o radar de hoje →</a>
+        <a class="btn-ghost" href="#assinar">Conhecer a assinatura</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>22</b>municípios monitorados</div>
+        <div><b>Diária</b>atualização automática</div>
+        <div><b>100%</b>fontes oficiais citadas</div>
+      </div>
     </div>
-    <div class="hero-meta">
-      <div><b>22</b>municípios monitorados</div>
-      <div><b>16</b>fontes acompanhadas</div>
-      <div><b>52</b>edições por ano</div>
-    </div>
+    <aside class="painel" aria-label="Hoje na região">
+      <div class="painel-topo"><span>Hoje na região</span><span class="vivo">ao vivo</span></div>
+      <div class="painel-grade">
+        <div><b id="hoje-abertas">–</b><span>licitações abertas</span></div>
+        <div><b id="hoje-valor">–</b><span>em valor estimado</span></div>
+        <div><b id="hoje-semana">–</b><span>fecham em 7 dias</span></div>
+        <div><b id="hoje-cidades">–</b><span>cidades consultadas</span></div>
+      </div>
+      <div class="painel-ind">
+        <div><span>Selic</span><b id="ind-selic">–</b></div>
+        <div><span>Dólar</span><b id="ind-dolar">–</b></div>
+        <div><span>IPCA 12m</span><b id="ind-ipca">–</b></div>
+      </div>
+      <a class="painel-link" href="/radar-ao-vivo">Abrir o radar completo →</a>
+      <p class="painel-nota" id="hoje-quando">Carregando os dados de hoje…</p>
+    </aside>
   </div>
 </section>
 
-<section id="radar-ao-vivo-home" style="padding:56px 0;border-bottom:1px solid var(--line);">
+<section id="radar-ao-vivo-home">
   <div class="wrap">
     <div class="eyebrow">Radar ao vivo · gratuito</div>
-    <h2 id="radarTitulo">O que a região está comprando agora.</h2>
-    <p class="section-lead">Licitações abertas nas 22 cidades, com valor, prazo e link oficial.</p>
-    <a class="btn-primary" href="/radar-ao-vivo" style="display:inline-block;margin-top:24px;">Abrir o radar →</a>
+    <h2 id="semana-titulo">O que a região está comprando agora.</h2>
+    <p class="section-lead">Cada cartão abre o edital oficial. A lista completa, com filtros por cidade e setor e download em planilha, está no radar.</p>
+    <div class="op-grade" id="semana-lista"></div>
+    <a class="btn-ghost" href="/radar-ao-vivo" style="display:inline-block;margin-top:28px;">Ver todas as licitações abertas →</a>
   </div>
 </section>
-<script>
-  fetch('/dados/licitacoes.json').then(function(r){return r.json();}).then(function(d){
-    var n = d.itens.filter(function(i){return new Date(i.prazo + '-03:00') > new Date();}).length;
-    if(n > 1) document.getElementById('radarTitulo').textContent = n + ' licitações abertas na região agora.';
-  }).catch(function(){});
-</script>
 
-<section id="leitura-aberta-home" style="padding:56px 0;border-bottom:1px solid var(--line);">
-  <div class="wrap">
-    <div class="eyebrow">Leitura aberta · gratuita</div>
-    <h2 style="max-width:600px;">Prova de qualidade, sem paywall.</h2>
-    <p class="section-lead">Matérias completas, sempre disponíveis, para você avaliar o padrão de análise antes de assinar.</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px;">
-      <a href="/leitura-aberta#materia-acu" style="display:block;background:var(--deep);padding:28px;text-decoration:none;color:var(--paper);">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-bright);margin-bottom:12px;">Infraestrutura · Política Regional</div>
-        <div style="font-family:'Fraunces',serif;font-size:18px;font-weight:600;line-height:1.25;margin-bottom:12px;">Eduardo Paes no Porto do Açu: o que a visita revela sobre o próximo ciclo de investimentos</div>
-        <div style="font-size:13px;color:var(--muted);">4 min de leitura · Ler matéria completa →</div>
-      </a>
-      <a href="/leitura-aberta#materia-firjan" style="display:block;background:var(--deep);padding:28px;text-decoration:none;color:var(--paper);">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-bright);margin-bottom:12px;">Planejamento Estratégico</div>
-        <div style="font-family:'Fraunces',serif;font-size:18px;font-weight:600;line-height:1.25;margin-bottom:12px;">O Norte Fluminense é a 4ª maior economia do Rio — e a Firjan mapeou pra onde ela vai crescer</div>
-        <div style="font-size:13px;color:var(--muted);">5 min de leitura · Ler matéria completa →</div>
-      </a>
-      <a href="/leitura-aberta#materia-eleitoral" style="display:block;background:var(--deep);padding:28px;text-decoration:none;color:var(--paper);">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-bright);margin-bottom:12px;">Cenário Político</div>
-        <div style="font-family:'Fraunces',serif;font-size:18px;font-weight:600;line-height:1.25;margin-bottom:12px;">Pesquisa mostra Eduardo Paes com desempenho fraco no Norte e Noroeste Fluminense</div>
-        <div style="font-size:13px;color:var(--muted);">3 min de leitura · Ler matéria completa →</div>
-      </a>
-    </div>
-  </div>
-</section>
 
 <section id="publico">
   <div class="wrap">
@@ -315,22 +335,19 @@
 
 <section id="amostra">
   <div class="wrap">
-    <div class="eyebrow">Amostra real</div>
-    <h2>Um recorte de uma edição recente.</h2>
-    <p class="section-lead">Isto é o topo de uma edição de verdade. O restante — leitura prática, recomendação de ação e oportunidade da semana — fica com os assinantes.</p>
-    <a href="#assinar" style="display:block;text-decoration:none;color:inherit;cursor:pointer;" onmouseover="this.style.opacity='0.92'" onmouseout="this.style.opacity='1'">
+    <div class="eyebrow">Amostra do que o assinante recebe</div>
+    <h2>Os dados são públicos. A leitura é o que vale.</h2>
+    <p class="section-lead">Abaixo, as maiores licitações abertas hoje na região. O assinante recebe, toda semana, quem pode disputar cada uma, o que pedir no edital e onde está a oportunidade.</p>
+    <a href="#assinar" style="display:block;text-decoration:none;color:inherit;">
     <div class="dossier">
       <div class="dossier-head">
-        <span>CIM-RJ · EDIÇÃO SEMANAL</span>
+        <span>CIM-RJ · MAIORES OPORTUNIDADES ABERTAS</span>
         <span>NORTE E NOROESTE FLUMINENSE</span>
       </div>
       <div class="dossier-body">
-        <div class="dossier-row"><span><span class="tag">ALTA</span>Porto do Açu — visita política reforça agenda de acesso</span><span class="mono" style="color:var(--muted)">72/100</span></div>
-        <div class="dossier-row"><span><span class="tag">ALTA</span>Demanda offshore em Macaé cresce até 396%</span><span class="mono" style="color:var(--muted)">80/100</span></div>
-        <div class="dossier-row"><span><span class="tag">MÉDIA</span>Estudo Firjan mapeia 9 frentes de crescimento regional</span><span class="mono" style="color:var(--muted)">68/100</span></div>
-        <div class="dossier-row"><span><span class="tag">MÉDIA</span>LDO 2027 aprovada em Campos e São João da Barra</span><span class="mono" style="color:var(--muted)">65/100</span></div>
+        <div id="amostra-lista"><div class="dossier-row"><span>Carregando…</span></div></div>
         <div class="blur-lock">
-          <div class="msg">🔒 mais 6 sinais + leitura prática — acesso de assinante</div>
+          <div class="msg">🔒 Leitura prática e recomendação de ação: acesso de assinante</div>
         </div>
       </div>
     </div>
@@ -404,6 +421,7 @@
     }
   });
 </script>
+<script src="/painel-hoje.js" defer></script>
 <script src="/busca-global.js" defer></script>
 </body>
 </html>

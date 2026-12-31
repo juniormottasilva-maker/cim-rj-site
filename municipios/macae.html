@@ -41,6 +41,17 @@
   </div>
 </div>
 
+<section class="ao-vivo"><div class="wrap" id="ao-vivo-municipio"></div></section>
+<style>
+  .ao-vivo{background:rgba(217,167,85,.05);}
+  .ao-vivo .sub{color:var(--muted);font-size:13.5px;margin-top:6px;}
+  .ao-vivo-lista{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px;}
+  .ao-vivo-item{display:flex;justify-content:space-between;gap:16px;background:var(--deep);padding:14px 16px;text-decoration:none;color:var(--paper);font-size:14.5px;}
+  .ao-vivo-item:hover{background:var(--ink);}
+  .ao-vivo-item .mono{color:var(--muted);font-size:12px;white-space:nowrap;}
+  @media (max-width:640px){.ao-vivo-item{flex-direction:column;gap:4px;}}
+</style>
+
 <section>
   <div class="wrap">
     <div class="eyebrow">01 · Perfil Econômico</div>
@@ -90,7 +101,8 @@
   </div>
 </section>
 
-<footer>CIM-RJ · Inteligência Municipal · Atualizado em julho/2026</footer>
+<footer>CIM-RJ · Inteligência Municipal · Perfil econômico de julho/2026 · Licitações atualizadas todo dia</footer>
 
+<script src="/municipio-ao-vivo.js" defer></script>
 </body>
 </html>

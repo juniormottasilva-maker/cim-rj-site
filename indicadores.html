@@ -66,61 +66,61 @@
 <div class="hero">
   <div class="wrap">
     <div class="stamp">Indicadores · gratuito</div>
-    <h1>O pulso da economia, em 4 números.</h1>
-    <p>Os principais indicadores macroeconômicos que afetam decisões de investimento e crédito na região — de fontes oficiais e gratuitas.</p>
-    <div class="update-note">🕐 Atualizado manualmente em 03/07/2026</div>
+    <h1>O pulso da economia, em 3 números.</h1>
+    <p>Os indicadores que mais pesam no custo do crédito, no câmbio e nos preços da região, lidos todo dia direto do Banco Central.</p>
+    <div class="update-note" id="ind-quando">Carregando os dados de hoje…</div>
   </div>
 </div>
 
 <div class="wrap">
-  <div class="kpi-grid">
-    <div class="kpi-card">
-      <div class="kpi-label">Taxa Selic</div>
-      <div class="kpi-value">14,25<small>% a.a.</small></div>
-      <div class="kpi-var">Meta definida pelo Copom · próxima reunião 4–5/08/2026</div>
-      <div class="kpi-interpretacao">📊 <b>Leitura executiva:</b> juros ainda em patamar restritivo — custo de crédito segue alto para expansão de negócios na região.</div>
-      <div class="kpi-source">Fonte: Banco Central do Brasil (oficial) · consultado 03/07/2026</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">Dólar Comercial (USD/BRL)</div>
-      <div class="kpi-value">R$ 5,21</div>
-      <div class="kpi-var up">Câmbio de referência do dia</div>
-      <div class="kpi-interpretacao">📊 <b>Leitura executiva:</b> câmbio nesse patamar favorece setores exportadores da região, como o petróleo do Porto do Açu.</div>
-      <div class="kpi-source">Fonte: mercado de câmbio (agregador) · consultado 03/07/2026</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">Ibovespa</div>
-      <div class="kpi-value">172.024<small> pts</small></div>
-      <div class="kpi-var up">+6,76% no acumulado do 1º semestre de 2026</div>
-      <div class="kpi-interpretacao">📊 <b>Leitura executiva:</b> alta no semestre indica apetite por risco no mercado brasileiro — sinal indireto positivo para captação de investimento.</div>
-      <div class="kpi-source">Fonte: B3 (via agregador de mercado) · fechamento 30/06/2026</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">Petróleo Brent</div>
-      <div class="kpi-value">US$ 70,69<small>/barril</small></div>
-      <div class="kpi-var down">Referência direta para a economia do Norte Fluminense</div>
-      <div class="kpi-interpretacao">📊 <b>Leitura executiva:</b> preço nesse patamar sustenta a atividade da Bacia de Campos sem sinalizar retração de investimento no curto prazo.</div>
-      <div class="kpi-source">Fonte: mercado internacional (agregador) · consultado 02/07/2026</div>
-    </div>
-  </div>
+  <div class="kpi-grid" id="ind-grade" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));"></div>
 </div>
 
 <section>
   <div class="wrap">
-    <div class="eyebrow">Por que estes 4 indicadores</div>
-    <p class="note">Selic e Dólar afetam diretamente o custo de crédito e investimento de qualquer negócio na região. O Ibovespa é termômetro de confiança do mercado brasileiro como um todo. O Brent é o indicador mais específico para o Norte Fluminense: toda a economia do Porto do Açu e da Bacia de Campos reage ao preço internacional do petróleo.</p>
+    <div class="eyebrow">Por que estes 3 indicadores</div>
+    <p class="note">A Selic define o custo do crédito para qualquer empresa da região. O dólar pesa no petróleo de Macaé e do Porto do Açu e em todo insumo importado. O IPCA mostra quanto os preços subiram em 12 meses, o que afeta contratos, salários e reajustes de licitações.</p>
   </div>
 </section>
 
 <section style="border-top:1px solid var(--line);">
   <div class="wrap">
     <div class="eyebrow">Metodologia e Observações</div>
-    <p class="note"><strong>Sobre gráficos de evolução histórica:</strong> esta página propositalmente não exibe gráficos de tendência — ainda não acumulamos histórico suficiente para isso. Um gráfico com poucos pontos de dado passaria uma falsa sensação de tendência. Assim que houver base histórica real (algumas semanas de coleta), os gráficos de evolução entram automaticamente, sem necessidade de reconstruir a página.</p>
-    <p class="note">Estes indicadores são atualizados manualmente, a partir de fontes públicas e gratuitas (Banco Central do Brasil para Selic; agregadores de mercado para câmbio, bolsa e commodities). Não há atualização automática em tempo real nesta fase — a data de consulta de cada indicador está informada individualmente acima. Para decisões financeiras que dependam de cotação em tempo real, consulte diretamente o Banco Central (bcb.gov.br) ou sua instituição financeira.</p>
+    <p class="note">Os números vêm do Sistema Gerenciador de Séries Temporais do Banco Central (séries 432, 1 e 13522) e são consultados automaticamente todo dia de manhã. Se a consulta falhar, a página mantém o último valor válido com a data de referência dele. Ibovespa e petróleo Brent saíram desta página porque não há uma fonte oficial gratuita que possamos consultar automaticamente; eles voltam quando houver.</p>
+    <p class="note">Para decisões que dependam de cotação em tempo real, consulte diretamente o Banco Central (bcb.gov.br) ou sua instituição financeira.</p>
   </div>
 </section>
 
 <footer>CIM-RJ · Central de Inteligência de Mercado — Norte e Noroeste Fluminense</footer>
 
+<script>
+(function(){
+  var FUSO="America/Sao_Paulo";
+  var SOBRE={
+    selic:["Meta definida pelo Copom","Quanto mais alta, mais caro fica pegar empréstimo para expandir, estocar ou financiar obra."],
+    dolar:["Cotação de venda do dia","Afeta o preço do petróleo produzido na região e de máquinas, peças e insumos importados."],
+    ipca:["Inflação oficial acumulada","Base usada para reajustar contratos, aluguéis e propostas de licitação."]
+  };
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
+  fetch("/dados/indicadores.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+    var g=document.getElementById("ind-grade");
+    d.itens.forEach(function(i){
+      var n=i.valor.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+      var ref=i.referencia.split("-"), s=SOBRE[i.id]||["",""];
+      var c=el("div","kpi-card"), v=el("div","kpi-value",i.unidade==="R$"?"R$ "+n:n);
+      if(i.unidade!=="R$") v.append(el("small","",i.unidade));
+      c.append(el("div","kpi-label",i.nome),v);
+      if(i.anterior!=null){
+        var dif=i.valor-i.anterior, cls="kpi-var";
+        c.append(el("div",cls,(dif>0?"▲ subiu":"▼ caiu")+" em relação ao valor anterior ("+i.anterior.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+")"));
+      }
+      c.append(el("div","kpi-interpretacao",s[1]));
+      c.append(el("div","kpi-source","Fonte: Banco Central do Brasil (oficial) · "+s[0]+" · referência "+(i.id==="ipca"?ref[1]+"/"+ref[0]:ref[2]+"/"+ref[1]+"/"+ref[0])));
+      g.append(c);
+    });
+    document.getElementById("ind-quando").textContent="🕐 Atualizado automaticamente em "+new Date(d.atualizado_em).toLocaleString("pt-BR",{timeZone:FUSO,dateStyle:"short",timeStyle:"short"});
+  }).catch(function(){document.getElementById("ind-quando").textContent="Indicadores indisponíveis agora. Tente de novo em instantes.";});
+})();
+</script>
 </body>
 </html>
