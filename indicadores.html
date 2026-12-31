@@ -105,14 +105,14 @@
   fetch("/dados/indicadores.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
     var g=document.getElementById("ind-grade");
     d.itens.forEach(function(i){
-      var n=i.valor.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2});
+      var casas=i.unidade==="R$"?4:2, n=i.valor.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:casas});
       var ref=i.referencia.split("-"), s=SOBRE[i.id]||["",""];
       var c=el("div","kpi-card"), v=el("div","kpi-value",i.unidade==="R$"?"R$ "+n:n);
       if(i.unidade!=="R$") v.append(el("small","",i.unidade));
       c.append(el("div","kpi-label",i.nome),v);
       if(i.anterior!=null){
         var dif=i.valor-i.anterior, cls="kpi-var";
-        c.append(el("div",cls,(dif>0?"▲ subiu":"▼ caiu")+" em relação ao valor anterior ("+i.anterior.toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+")"));
+        c.append(el("div",cls,(dif>0?"▲ subiu":"▼ caiu")+" em relação ao valor anterior ("+i.anterior.toLocaleString("pt-BR",{minimumFractionDigits:i.unidade==="R$"?4:2,maximumFractionDigits:i.unidade==="R$"?4:2})+")"));
       }
       c.append(el("div","kpi-interpretacao",s[1]));
       c.append(el("div","kpi-source","Fonte: Banco Central do Brasil (oficial) · "+s[0]+" · referência "+(i.id==="ipca"?ref[1]+"/"+ref[0]:ref[2]+"/"+ref[1]+"/"+ref[0])));
