@@ -1,0 +1,27 @@
+# Todo dia, de manhã cedo: coleta licitações e indicadores e atualiza a pasta dados/.
+name: Robô do radar
+on:
+  schedule:
+    - cron: "17 8 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["robo/**", ".github/workflows/robo-radar.yml"]
+concurrency: robo-radar
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 robo/coletar.py
+      - name: Salvar se mudou
+        run: |
+          git config user.name "Robo CIM-RJ"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet && exit 0
+          git commit -m "dados: radar atualizado"
+          git pull --rebase
+          git push
