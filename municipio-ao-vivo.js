@@ -7,7 +7,11 @@
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
   function slug(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
   function reais(v) { return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 }); }
-  function frase(s) { return s !== s.toUpperCase() ? s : s.charAt(0) + s.slice(1).toLowerCase(); }
+  function frase(s) {
+    var letras = s.replace(/[^A-Za-zÀ-ÿ]/g, ""), maiusculas = letras.replace(/[^A-ZÀ-Þ]/g, "").length;
+    if (!letras.length || maiusculas / letras.length < 0.7) return s;
+    return s.charAt(0) + s.slice(1).toLowerCase();
+  }
   var aqui = location.pathname.split("/").pop().replace(/\.html$/, "");
   fetch("/dados/licitacoes.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
     var cidade = d.cidades.filter(function (c) { return slug(c.nome) === aqui; })[0];
