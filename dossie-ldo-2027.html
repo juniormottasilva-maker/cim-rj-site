@@ -22,193 +22,21 @@
 </head>
 <body class="dossie-page">
 
-<header>
-  <div class="wrap row">
-    <div class="logo">CIM<span>-RJ</span></div>
-    <a class="back" href="/area-restrita">← Voltar às edições</a>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <div class="stamp">Dossiê executivo · Edição #005</div>
-    <h1>Campos e São João da Barra aprovam LDO 2027 + reposição salarial</h1>
-    <div class="meta-row"><span>📍 Campos dos Goytacazes · São João da Barra</span><span>📅 Semana 30/06–06/07/2026</span><span>🏷️ Gestão Pública · Finanças Municipais</span>
-      <span>🕐 Publicado em: Sexta-feira, 03/07/2026 às 05:00 (horário de Brasília)</span>
-    </div>
+<div id="gate">
+  <div class="gate-box">
+    <div class="stamp">Acesso restrito</div>
+    <h1>CIM-RJ · Assinantes</h1>
+    <p>Digite o usuário e a senha enviados por e-mail após sua assinatura.</p>
+    <input type="text" id="user" placeholder="Usuário" autofocus autocapitalize="off" autocorrect="off">
+    <input type="password" id="pw" placeholder="Senha de acesso">
+    <button onclick="tryUnlock()" id="btnEntrar">Entrar</button>
+    <div class="gate-error" id="err">Usuário ou senha incorretos.</div>
+    <div class="foot">Ainda não é assinante? <a href="/">Ver planos</a></div>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">01 · Resumo Executivo</div>
-    <h2>O que você precisa saber em 30 segundos</h2>
-    <div class="w-grid"><div class="w-card"><div class="k">O que aconteceu</div><div class="v">Câmaras de Campos e São João da Barra aprovaram a LDO 2027; Campos aprovou também reposição salarial de 4,26% para servidores.</div></div><div class="w-card"><div class="k">Onde</div><div class="v">Câmaras Municipais de Campos dos Goytacazes e São João da Barra.</div></div><div class="w-card"><div class="k">Quando</div><div class="v">Sessão de 30 de junho de 2026.</div></div><div class="w-card"><div class="k">Quem está envolvido</div><div class="v">Câmaras Municipais, prefeituras e servidores públicos dos dois municípios.</div></div></div>
-    <div class="w-card" style="margin-top:1px;"><div class="k">Por que importa</div><div class="v" style="font-size:15px;">LDO aprovada com metas fiscais claras (R$922 milhões em São João da Barra) sinaliza previsibilidade orçamentária para 2027 — base para a LOA que vem a seguir.</div></div>
-  </div>
-</section>
+<div id="content" style="display:none"></div>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">02 · Diagnóstico Estratégico</div>
-    <h2>Por que isso está acontecendo agora</h2>
-    <div class="diag-item"><h4>Por que ocorreu?</h4><p>Trâmite orçamentário anual obrigatório — LDO precisa ser aprovada antes da Lei Orçamentária Anual (LOA).</p></div><div class="diag-item"><h4>Quem ganha?</h4><p>Servidores municipais de Campos, com reposição salarial; fornecedores que acompanham de perto a elaboração da LOA subsequente.</p></div><div class="diag-item"><h4>Quem perde ou fica pressionado?</h4><p>Municípios vizinhos sem clareza orçamentária equivalente competem em desvantagem por investimento e crédito.</p></div><div class="diag-item"><h4>Próximos movimentos esperados</h4><p>Elaboração e votação da LOA 2027 nos próximos meses, definindo onde o orçamento aprovado será de fato investido.</p></div>
-    <div class="disclaimer">⚠️ Esta seção é leitura analítica do CIM-RJ, construída a partir dos fatos confirmados acima — não são declarações oficiais das fontes citadas.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">03 · IRCO</div>
-    <h2>Índice de Relevância e Criticidade Operacional</h2>
-    <div class="irco-box">
-      <div class="irco-title">Campos e São João da Barra aprovam LDO 2027 + reposição sala</div>
-      <div class="irco-sub">METODOLOGIA CIM-RJ · 6 DIMENSÕES · ESCALA 0–100</div>
-      
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Econômico</span><span class="val">55</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:55%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Regional</span><span class="val">60</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:60%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Empresarial</span><span class="val">50</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:50%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Risco</span><span class="val">15</span></div>
-        <div class="gauge-track"><div class="gauge-fill risk" style="width:15%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Oportunidade</span><span class="val">45</span></div>
-        <div class="gauge-track"><div class="gauge-fill opp" style="width:45%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Urgência</span><span class="val">35</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:35%"></div></div>
-      </div>
-      <div class="irco-score">
-        <div class="num">65</div>
-        <div class="lbl">IRCO GERAL /100<br>Classificação: MÉDIA</div>
-      </div>
-    </div>
-    <div class="disclaimer">⚠️ Os 6 indicadores acima são a metodologia proprietária CIM-RJ (ponderação qualitativa do time editorial) — não são dados de mercado, e sim uma nota de leitura estratégica.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">04 · Impacto por Público</div>
-    <h2>O que isso significa pra cada perfil</h2>
-    <div class="pub-grid"><div class="pub-card" data-pub="ldo-emp" onclick="togglePub('ldo-emp')"><div class="tag">Empresários</div><p>Oportunidade de acompanhar a LOA 2027 para identificar linhas de fornecimento ao poder público.</p></div><div class="pub-card" data-pub="ldo-inv" onclick="togglePub('ldo-inv')"><div class="tag">Investidores</div><p>Sinal de saúde fiscal municipal — relevante para avaliação de risco de parcerias público-privadas.</p></div><div class="pub-card" data-pub="ldo-pref" onclick="togglePub('ldo-pref')"><div class="tag">Prefeituras</div><p>Item central — previsibilidade orçamentária para o próximo ciclo.</p></div><div class="pub-card" data-pub="ldo-agro" onclick="togglePub('ldo-agro')"><div class="tag">Agronegócio</div><p>Impacto indireto, conforme prioridades da LOA.</p></div><div class="pub-card" data-pub="ldo-log" onclick="togglePub('ldo-log')"><div class="tag">Logística</div><p>Impacto indireto, dependente de obras públicas priorizadas na LOA.</p></div><div class="pub-card" data-pub="ldo-con" onclick="togglePub('ldo-con')"><div class="tag">Construção Civil</div><p>Potencial fornecedor de obras públicas municipais, a depender da LOA.</p></div><div class="pub-card" data-pub="ldo-com" onclick="togglePub('ldo-com')"><div class="tag">Comércio</div><p>Reposição salarial de servidores injeta poder de compra local em Campos.</p></div><div class="pub-card" data-pub="ldo-ind" onclick="togglePub('ldo-ind')"><div class="tag">Indústrias</div><p>Impacto indireto via ambiente de negócios municipal.</p></div><div class="pub-card" data-pub="ldo-pop" onclick="togglePub('ldo-pop')"><div class="tag">População</div><p>Servidores municipais de Campos recebem reajuste direto de 4,26%.</p></div><div class="pub-detalhe" id="pubdet-ldo-emp">
-      <h5>Empresários</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Poucos empresários locais acompanham de perto o processo orçamentário municipal.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de informação clara sobre quando e como participar do processo da LOA.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Acompanhar a elaboração da LOA 2027 assim que ela começar, para identificar oportunidades de fornecimento.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-inv">
-      <h5>Investidores</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Investidores avaliam risco fiscal municipal antes de propor parcerias público-privadas.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de histórico público de execução orçamentária que comprove credibilidade fiscal.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Usar a LDO aprovada como ponto de partida para avaliar viabilidade de PPPs municipais.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-pref">
-      <h5>Prefeituras</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Campos e São João da Barra já aprovaram suas metas fiscais para 2027.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Risco de a arrecadação real não acompanhar as metas fiscais projetadas na LDO.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Monitorar de perto a arrecadação ao longo do ano para ajustar a LOA com realismo.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-agro">
-      <h5>Agronegócio</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>O agronegócio não é o foco central da LDO aprovada nos dois municípios.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Risco de ficar fora das prioridades orçamentárias definidas na LOA subsequente.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Produtores organizados podem buscar representação para incluir pautas do agro na LOA 2027.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-log">
-      <h5>Logística</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Obras de infraestrutura logística dependem diretamente do que for definido na LOA.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Incerteza sobre quais obras de acesso serão de fato priorizadas no orçamento.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Fornecedores de logística devem acompanhar a LOA para antecipar editais de infraestrutura.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-con">
-      <h5>Construção Civil</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Construtoras locais dependem diretamente de obras públicas municipais para parte da receita.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de visibilidade antecipada sobre quais obras entrarão na LOA 2027.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Acompanhar de perto a elaboração da LOA para se preparar com antecedência para editais.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-com">
-      <h5>Comércio</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Servidores municipais de Campos vão receber reposição salarial de 4,26%.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Efeito no comércio local pode ser diluído se vier acompanhado de aumento de custo de vida.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Comércio local pode direcionar campanhas para o período de pagamento do reajuste salarial.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-ind">
-      <h5>Indústrias</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Indústrias locais dependem indiretamente da saúde fiscal municipal para incentivos e serviços públicos.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Risco de contingenciamento de incentivos fiscais caso a arrecadação não confirme as metas da LDO.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Acompanhar a execução orçamentária ao longo do ano antes de contar com incentivos fiscais prometidos.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-ldo-pop">
-      <h5>População</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Servidores municipais de Campos são diretamente beneficiados pelo reajuste salarial aprovado.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>População em geral ainda não sabe quais serviços públicos serão priorizados na LOA 2027.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Acompanhar as audiências públicas da LOA para opinar sobre prioridades de investimento municipal.</p></div>
-    </div></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">05 · Cenários</div>
-    <h2>Como isso pode evoluir</h2>
-    <div class="cen-row"><div class="cen-tag">Curto prazo</div><p>Sanção formal da LDO e início da elaboração da LOA 2027.</p></div><div class="cen-row"><div class="cen-tag">Médio prazo</div><p>Votação da LOA definindo investimentos prioritários para o ano.</p></div><div class="cen-row"><div class="cen-tag">Longo prazo</div><p>Execução orçamentária de 2027 — o real teste de aderência entre o planejado e o executado.</p></div>
-  </div>
-</section>
-
-<section style="border-bottom:none;">
-  <div class="wrap">
-    <div class="eyebrow">06 · Oportunidades</div>
-    <h2>O que fica em aberto pra quem chegar primeiro</h2>
-    <div class="opp-list"><div class="opp-item"><span class="ico">→</span> Fornecedores de serviços públicos devem acompanhar de perto a elaboração da LOA 2027 assim que iniciar</div><div class="opp-item"><span class="ico">→</span> Empresas de consultoria em licitações podem se antecipar mapeando editais prováveis para 2027</div></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">Riscos</div>
-    <h2>O que pode não se confirmar</h2>
-    <p style="font-size:15px;">Metas fiscais da LDO são projeções — risco de a arrecadação real não acompanhar o previsto, o que pode reduzir o orçamento efetivamente disponível na LOA 2027.</p>
-  </div>
-</section>
-
-<section style="border-bottom:none;">
-  <div class="wrap">
-    <div class="eyebrow">Metodologia e Fontes</div>
-    <h2>Como validamos esta análise</h2>
-    
-    <div style="border:1px solid var(--line);background:var(--deep);border-radius:6px;padding:24px 28px;margin-top:16px;">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap;">
-        <span style="font-family:'Fraunces',serif;font-size:20px;color:var(--brass-bright);">★★★★☆</span>
-      </div>
-      <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);width:140px;">Fonte primária</td><td style="padding:10px 0;">ClickCampos (01/07/2026)</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Fontes complementares</td><td style="padding:10px 0;">Câmara Municipal de Campos dos Goytacazes (ata oficial)</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Data de publicação</td><td style="padding:10px 0;">01/07/2026</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Data de consulta</td><td style="padding:10px 0;">02/07/2026</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Convergência</td><td style="padding:10px 0;">Fato administrativo confirmado por veículo de imprensa regional e ato oficial da Câmara Municipal.</td></tr>
-      </table>
-      <div class="disclaimer" style="margin-top:18px;">⚠️ Metas fiscais da LDO são projeções — execução real depende da LOA e da arrecadação efetiva ao longo de 2027.</div>
-    </div>
-  </div>
-</section>
-
-<footer>CIM-RJ · Dossiê Executivo</footer>
-
-
-<script>
-  function togglePub(id){
-    document.querySelectorAll('.pub-detalhe').forEach(el => { if(el.id !== 'pubdet-'+id) el.classList.remove('show'); });
-    document.querySelectorAll('.pub-card').forEach(el => { if(el.dataset.pub !== id) el.classList.remove('active'); });
-    const det = document.getElementById('pubdet-'+id);
-    const card = document.querySelector('.pub-card[data-pub="'+id+'"]');
-    const open = det.classList.contains('show');
-    if(open){ det.classList.remove('show'); card.classList.remove('active'); }
-    else { det.classList.add('show'); card.classList.add('active'); }
-  }
-</script>
+<script src="/acesso.js" data-slug="dossie-ldo-2027"></script>
 </body>
 </html>

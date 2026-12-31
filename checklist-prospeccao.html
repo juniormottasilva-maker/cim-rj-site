@@ -41,81 +41,56 @@
   .item p{margin:0;font-size:14.5px;}
   .progresso{margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--brass-bright);}
   footer{padding:36px 0;text-align:center;color:var(--muted);font-size:12px;font-family:'IBM Plex Mono',monospace;}
+  /* ===== gate ===== */
+  #gate{
+    min-height:100vh;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(ellipse 900px 500px at 50% -10%, rgba(184,134,59,.14), transparent 60%), var(--ink);
+    padding:24px;
+  }
+  .gate-box{
+    max-width:400px;width:100%;border:1px solid var(--line);background:var(--deep);
+    border-radius:6px;padding:40px 32px;text-align:center;
+  }
+  .gate-box .stamp{
+    display:inline-flex;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--brass-bright);border:1px solid var(--brass);
+    padding:6px 12px;border-radius:2px;margin-bottom:20px;
+  }
+  .gate-box h1{font-family:'Fraunces',serif;font-weight:600;font-size:24px;margin-bottom:10px;}
+  .gate-box p{color:var(--muted);font-size:14px;margin-bottom:24px;}
+  .gate-box input{
+    width:100%;padding:14px 16px;border-radius:3px;border:1px solid var(--line);
+    background:var(--ink);color:var(--paper);font-size:15px;margin-bottom:12px;
+    font-family:'IBM Plex Mono',monospace;
+  }
+  .gate-box input:focus{outline:none;border-color:var(--brass);}
+  .gate-box button{
+    width:100%;padding:14px;border:none;border-radius:3px;background:var(--brass-bright);
+    color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;
+  }
+  .gate-box button:hover{background:var(--brass);}
+  .gate-error{color:#e0663f;font-size:13px;margin-top:12px;display:none;font-family:'IBM Plex Mono',monospace;}
+  .gate-box .foot{margin-top:24px;font-size:12.5px;color:var(--muted);}
+
 </style>
 </head>
 <body>
-<div id="gate" class="gate-simple">
-  <div class="box">
-    <div class="stamp">🔒 Conteúdo de assinante</div>
-    <h1>Este checklist é exclusivo para assinantes.</h1>
-    <p>Faça login na área do assinante para acessá-lo.</p>
-    <a class="back" href="/area-restrita">Fazer login →</a>
+
+<div id="gate">
+  <div class="gate-box">
+    <div class="stamp">Acesso restrito</div>
+    <h1>CIM-RJ · Assinantes</h1>
+    <p>Digite o usuário e a senha enviados por e-mail após sua assinatura.</p>
+    <input type="text" id="user" placeholder="Usuário" autofocus autocapitalize="off" autocorrect="off">
+    <input type="password" id="pw" placeholder="Senha de acesso">
+    <button onclick="tryUnlock()" id="btnEntrar">Entrar</button>
+    <div class="gate-error" id="err">Usuário ou senha incorretos.</div>
+    <div class="foot">Ainda não é assinante? <a href="/">Ver planos</a></div>
   </div>
 </div>
-<div id="content" style="display:none">
-<header><div class="row"><a class="logo" href="/">CIM<span>-RJ</span></a><a class="back" href="/area-restrita">← Área do assinante</a></div></header>
-<div class="hero">
-  <div class="wrap">
-    <div class="stamp">Ferramenta · Checklist de Prospecção</div>
-    <h1>Antes de abordar qualquer oportunidade da região.</h1>
-    <p>Marque cada item — seu progresso fica salvo neste navegador.</p>
-    <div class="progresso" id="progresso">0 de 12 concluídos</div>
-  </div>
-</div>
-<div class="wrap">
-  <div class="grupo">
-    <div class="grupo-titulo">Antes do primeiro contato</div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Li o dossiê completo relacionado à oportunidade (não só a manchete)</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Identifiquei quem toma a decisão do outro lado (nome, cargo, contato)</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Verifiquei se minha empresa tem os documentos/certidões em dia</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Chequei se preciso de ISO ou licença específica para essa oportunidade</p></div>
-  </div>
-  <div class="grupo">
-    <div class="grupo-titulo">Preparação da abordagem</div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Preparei um material breve (1 página) sobre minha empresa</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Defini uma proposta de valor clara e específica pra esse contato</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Escolhi o canal certo (e-mail formal, WhatsApp, visita presencial)</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Defini um prazo realista pra resposta antes de fazer follow-up</p></div>
-  </div>
-  <div class="grupo">
-    <div class="grupo-titulo">Depois do primeiro contato</div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Registrei a data e o resumo da conversa em algum lugar (CRM ou planilha)</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Agendei o follow-up na agenda, não só "de cabeça"</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Identifiquei o próximo passo concreto (reunião, proposta, cadastro)</p></div>
-    <div class="item" onclick="toggle(this)"><div class="check">✓</div><p>Marquei no calendário quando revisitar essa oportunidade caso não avance</p></div>
-  </div>
-</div>
-<footer>CIM-RJ · Ferramentas do Assinante</footer>
-<script>
-  function atualizarProgresso(){
-    const total = document.querySelectorAll('.item').length;
-    const feitos = document.querySelectorAll('.item.done').length;
-    document.getElementById('progresso').textContent = feitos + ' de ' + total + ' concluídos';
-  }
-  function toggle(el){
-    el.classList.toggle('done');
-    const items = Array.from(document.querySelectorAll('.item'));
-    const idx = items.indexOf(el);
-    const estados = items.map(i => i.classList.contains('done'));
-    localStorage.setItem('cimrj_checklist_prospeccao', JSON.stringify(estados));
-    atualizarProgresso();
-  }
-  (function carregar(){
-    const salvo = localStorage.getItem('cimrj_checklist_prospeccao');
-    if(salvo){
-      const estados = JSON.parse(salvo);
-      const items = document.querySelectorAll('.item');
-      items.forEach((el, i) => { if(estados[i]) el.classList.add('done'); });
-    }
-    atualizarProgresso();
-  })();
-</script>
-</div>
-<script>
-  if (sessionStorage.getItem('cimrj_unlocked') === '1') {
-    document.getElementById('gate').style.display = 'none';
-    document.getElementById('content').style.display = 'block';
-  }
-</script>
+
+<div id="content" style="display:none"></div>
+
+<script src="/acesso.js" data-slug="checklist-prospeccao"></script>
 </body>
 </html>

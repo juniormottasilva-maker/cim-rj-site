@@ -22,193 +22,21 @@
 </head>
 <body class="dossie-page">
 
-<header>
-  <div class="wrap row">
-    <div class="logo">CIM<span>-RJ</span></div>
-    <a class="back" href="/area-restrita">← Voltar às edições</a>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <div class="stamp">Dossiê executivo · Edição #004</div>
-    <h1>Estudo Firjan "Rio de Futuro" — Norte Fluminense é a 4ª maior economia do estado</h1>
-    <div class="meta-row"><span>📍 Norte Fluminense</span><span>📅 Semana 23–29/06/2026</span><span>🏷️ Planejamento Estratégico Regional</span>
-      <span>🕐 Publicado em: Sexta-feira, 03/07/2026 às 05:00 (horário de Brasília)</span>
-    </div>
+<div id="gate">
+  <div class="gate-box">
+    <div class="stamp">Acesso restrito</div>
+    <h1>CIM-RJ · Assinantes</h1>
+    <p>Digite o usuário e a senha enviados por e-mail após sua assinatura.</p>
+    <input type="text" id="user" placeholder="Usuário" autofocus autocapitalize="off" autocorrect="off">
+    <input type="password" id="pw" placeholder="Senha de acesso">
+    <button onclick="tryUnlock()" id="btnEntrar">Entrar</button>
+    <div class="gate-error" id="err">Usuário ou senha incorretos.</div>
+    <div class="foot">Ainda não é assinante? <a href="/">Ver planos</a></div>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">01 · Resumo Executivo</div>
-    <h2>O que você precisa saber em 30 segundos</h2>
-    <div class="w-grid"><div class="w-card"><div class="k">O que aconteceu</div><div class="v">Firjan apresentou estudo mapeando o Norte Fluminense como 4ª maior economia do RJ e 9 frentes de crescimento para a próxima década.</div></div><div class="w-card"><div class="k">Onde</div><div class="v">Apresentado ao Conselho da Firjan Norte Fluminense, em Campos dos Goytacazes.</div></div><div class="w-card"><div class="k">Quando</div><div class="v">Repercussão contínua desde março/2026, destacado nesta edição.</div></div><div class="w-card"><div class="k">Quem está envolvido</div><div class="v">Firjan Norte Fluminense, empresários e gestores públicos da região.</div></div></div>
-    <div class="w-card" style="margin-top:1px;"><div class="k">Por que importa</div><div class="v" style="font-size:15px;">Funciona como roteiro oficial de investimento regional — referência para estruturar propostas de negócio pelos próximos 10 anos.</div></div>
-  </div>
-</section>
+<div id="content" style="display:none"></div>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">02 · Diagnóstico Estratégico</div>
-    <h2>Por que isso está acontecendo agora</h2>
-    <div class="diag-item"><h4>Por que ocorreu?</h4><p>Iniciativa da Firjan para consolidar planejamento estratégico de médio-longo prazo para o estado, com recorte regional.</p></div><div class="diag-item"><h4>Quem ganha?</h4><p>Empresas que alinham seus produtos/serviços às 9 frentes mapeadas ganham vantagem de posicionamento.</p></div><div class="diag-item"><h4>Quem perde ou fica pressionado?</h4><p>Setores fora do mapeamento podem ficar com menos atenção institucional e de investimento nos próximos anos.</p></div><div class="diag-item"><h4>Próximos movimentos esperados</h4><p>Tendência de novos investimentos públicos e privados alinhados às 9 frentes identificadas, de forma gradual.</p></div>
-    <div class="disclaimer">⚠️ Esta seção é leitura analítica do CIM-RJ, construída a partir dos fatos confirmados acima — não são declarações oficiais das fontes citadas.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">03 · IRCO</div>
-    <h2>Índice de Relevância e Criticidade Operacional</h2>
-    <div class="irco-box">
-      <div class="irco-title">Estudo Firjan "Rio de Futuro" — Norte Fluminense é a 4ª maio</div>
-      <div class="irco-sub">METODOLOGIA CIM-RJ · 6 DIMENSÕES · ESCALA 0–100</div>
-      
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Econômico</span><span class="val">70</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:70%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Regional</span><span class="val">88</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:88%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Empresarial</span><span class="val">60</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:60%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Risco</span><span class="val">20</span></div>
-        <div class="gauge-track"><div class="gauge-fill risk" style="width:20%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Oportunidade</span><span class="val">75</span></div>
-        <div class="gauge-track"><div class="gauge-fill opp" style="width:75%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Urgência</span><span class="val">40</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:40%"></div></div>
-      </div>
-      <div class="irco-score">
-        <div class="num">68</div>
-        <div class="lbl">IRCO GERAL /100<br>Classificação: MÉDIA</div>
-      </div>
-    </div>
-    <div class="disclaimer">⚠️ Os 6 indicadores acima são a metodologia proprietária CIM-RJ (ponderação qualitativa do time editorial) — não são dados de mercado, e sim uma nota de leitura estratégica.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">04 · Impacto por Público</div>
-    <h2>O que isso significa pra cada perfil</h2>
-    <div class="pub-grid"><div class="pub-card" data-pub="firjan-emp" onclick="togglePub('firjan-emp')"><div class="tag">Empresários</div><p>Roteiro para estruturar produtos/serviços alinhados às frentes de crescimento oficiais.</p></div><div class="pub-card" data-pub="firjan-inv" onclick="togglePub('firjan-inv')"><div class="tag">Investidores</div><p>Referência de baixo risco para decisões de alocação de capital na região.</p></div><div class="pub-card" data-pub="firjan-pref" onclick="togglePub('firjan-pref')"><div class="tag">Prefeituras</div><p>Base para planejamento de atração de investimento municipal.</p></div><div class="pub-card" data-pub="firjan-agro" onclick="togglePub('firjan-agro')"><div class="tag">Agronegócio</div><p>Não é uma das 9 frentes centrais — impacto indireto.</p></div><div class="pub-card" data-pub="firjan-log" onclick="togglePub('firjan-log')"><div class="tag">Logística</div><p>Uma das 9 frentes diretamente mapeadas — alta relevância.</p></div><div class="pub-card" data-pub="firjan-con" onclick="togglePub('firjan-con')"><div class="tag">Construção Civil</div><p>Beneficiada indiretamente pela expansão de múltiplas frentes.</p></div><div class="pub-card" data-pub="firjan-com" onclick="togglePub('firjan-com')"><div class="tag">Comércio</div><p>Impacto de médio prazo, conforme a economia regional se expande.</p></div><div class="pub-card" data-pub="firjan-ind" onclick="togglePub('firjan-ind')"><div class="tag">Indústrias</div><p>Química, naval e aeroespacial estão entre as frentes diretamente mapeadas.</p></div><div class="pub-card" data-pub="firjan-pop" onclick="togglePub('firjan-pop')"><div class="tag">População</div><p>Mais empregos e diversificação econômica ao longo da década.</p></div><div class="pub-detalhe" id="pubdet-firjan-emp">
-      <h5>Empresários</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Poucas empresas locais conhecem ou usam o estudo da Firjan para planejar seus negócios.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de tradução prática de um estudo estratégico de 10 anos para decisões do dia a dia.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Estruturar produtos e serviços alinhados a pelo menos uma das 9 frentes mapeadas pelo estudo.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-inv">
-      <h5>Investidores</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Investidores externos têm pouca referência estruturada sobre o potencial da região.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Ausência de um selo oficial de credibilidade que sustente decisões de investimento.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Usar o estudo da Firjan como validação institucional em teses de investimento na região.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-pref">
-      <h5>Prefeituras</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Cada prefeitura planeja atração de investimento de forma isolada, sem visão regional integrada.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de coordenação entre municípios competindo pelos mesmos investidores.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Usar o estudo como base comum para planejamento coordenado entre os municípios da região.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-agro">
-      <h5>Agronegócio</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>O agronegócio não aparece como uma das 9 frentes prioritárias mapeadas pelo estudo.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Risco de menor atenção institucional e de investimento comparado aos setores mapeados.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Buscar visibilidade própria através de iniciativas locais, como o AgroCoop, para compensar a ausência no estudo.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-log">
-      <h5>Logística</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Logística e portos já são reconhecidos oficialmente como frente prioritária de crescimento.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Concorrência por investimento com outras frentes também prioritárias no mesmo estudo.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Empresas de logística podem usar o estudo para embasar pedidos de investimento público no setor.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-con">
-      <h5>Construção Civil</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Construção civil se beneficia indiretamente de qualquer uma das 9 frentes que avançar.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Dificuldade de prever qual frente vai gerar demanda de obras primeiro.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Diversificar carteira de clientes entre múltiplas frentes em vez de apostar em uma só.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-com">
-      <h5>Comércio</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Comércio local ainda não sente impacto direto de um estudo de horizonte de 10 anos.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Dificuldade de conectar planejamento estratégico de longo prazo a decisões comerciais de curto prazo.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Acompanhar quais frentes avançam mais rápido para antecipar demanda de consumo local.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-ind">
-      <h5>Indústrias</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Indústria naval, química e aeroespacial aparecem como frentes prioritárias, mas ainda incipientes.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Distância entre o mapeamento estratégico e a existência de ecossistema industrial real hoje.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Empresas industriais podem usar o estudo para negociar incentivos fiscais alinhados às frentes oficiais.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-firjan-pop">
-      <h5>População</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>População local ainda não tem clareza sobre quais empregos essas 9 frentes vão gerar.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de conexão entre o estudo estratégico e a formação profissional oferecida localmente.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Escolas técnicas e universidades locais podem alinhar cursos às 9 frentes mapeadas desde já.</p></div>
-    </div></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">05 · Cenários</div>
-    <h2>Como isso pode evoluir</h2>
-    <div class="cen-row"><div class="cen-tag">Curto prazo</div><p>Divulgação e debate do estudo entre empresários e poder público regional.</p></div><div class="cen-row"><div class="cen-tag">Médio prazo</div><p>Primeiros investimentos alinhados às frentes de energia e logística, historicamente mais rápidas de amadurecer.</p></div><div class="cen-row"><div class="cen-tag">Longo prazo</div><p>Potencial de R$279 bilhões em crescimento para a indústria fluminense em 10 anos, conforme o estudo.</p></div>
-  </div>
-</section>
-
-<section style="border-bottom:none;">
-  <div class="wrap">
-    <div class="eyebrow">06 · Oportunidades</div>
-    <h2>O que fica em aberto pra quem chegar primeiro</h2>
-    <div class="opp-list"><div class="opp-item"><span class="ico">→</span> Empresas de transição energética podem se posicionar cedo como uma das frentes prioritárias</div><div class="opp-item"><span class="ico">→</span> Consultorias estratégicas podem usar o documento como base para diagnósticos regionais</div><div class="opp-item"><span class="ico">→</span> Empreendedores de economia criativa e turismo têm roteiro oficial para buscar apoio institucional</div></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">Riscos</div>
-    <h2>O que pode não se confirmar</h2>
-    <p style="font-size:15px;">Estudos estratégicos de horizonte de 10 anos frequentemente têm ritmo de execução mais lento que o projetado — risco de expectativa desalinhada com o avanço real de cada uma das 9 frentes.</p>
-  </div>
-</section>
-
-<section style="border-bottom:none;">
-  <div class="wrap">
-    <div class="eyebrow">Metodologia e Fontes</div>
-    <h2>Como validamos esta análise</h2>
-    
-    <div style="border:1px solid var(--line);background:var(--deep);border-radius:6px;padding:24px 28px;margin-top:16px;">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap;">
-        <span style="font-family:'Fraunces',serif;font-size:20px;color:var(--brass-bright);">★★★★☆</span>
-      </div>
-      <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);width:140px;">Fonte primária</td><td style="padding:10px 0;">Firjan Norte Fluminense</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Fontes complementares</td><td style="padding:10px 0;">J3News</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Data de publicação</td><td style="padding:10px 0;">mar/2026 (repercussão contínua)</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Data de consulta</td><td style="padding:10px 0;">02/07/2026</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Convergência</td><td style="padding:10px 0;">Documento institucional oficial de entidade de classe — fonte Nível A+.</td></tr>
-      </table>
-      <div class="disclaimer" style="margin-top:18px;">⚠️ Estudo de horizonte de 10 anos — ritmo de execução real das 9 frentes pode variar significativamente entre elas.</div>
-    </div>
-  </div>
-</section>
-
-<footer>CIM-RJ · Dossiê Executivo</footer>
-
-
-<script>
-  function togglePub(id){
-    document.querySelectorAll('.pub-detalhe').forEach(el => { if(el.id !== 'pubdet-'+id) el.classList.remove('show'); });
-    document.querySelectorAll('.pub-card').forEach(el => { if(el.dataset.pub !== id) el.classList.remove('active'); });
-    const det = document.getElementById('pubdet-'+id);
-    const card = document.querySelector('.pub-card[data-pub="'+id+'"]');
-    const open = det.classList.contains('show');
-    if(open){ det.classList.remove('show'); card.classList.remove('active'); }
-    else { det.classList.add('show'); card.classList.add('active'); }
-  }
-</script>
+<script src="/acesso.js" data-slug="dossie-firjan"></script>
 </body>
 </html>

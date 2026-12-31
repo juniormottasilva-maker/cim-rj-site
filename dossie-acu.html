@@ -22,193 +22,21 @@
 </head>
 <body class="dossie-page">
 
-<header>
-  <div class="wrap row">
-    <div class="logo">CIM<span>-RJ</span></div>
-    <a class="back" href="/area-restrita">← Voltar às edições</a>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <div class="stamp">Dossiê executivo · Edição #004</div>
-    <h1>Eduardo Paes no Porto do Açu — aval político para expansão de acesso</h1>
-    <div class="meta-row"><span>📍 São João da Barra</span><span>📅 Semana 23–29/06/2026</span><span>🏷️ Infraestrutura Portuária · Política Regional</span>
-      <span>🕐 Publicado em: Sexta-feira, 03/07/2026 às 05:00 (horário de Brasília)</span>
-    </div>
+<div id="gate">
+  <div class="gate-box">
+    <div class="stamp">Acesso restrito</div>
+    <h1>CIM-RJ · Assinantes</h1>
+    <p>Digite o usuário e a senha enviados por e-mail após sua assinatura.</p>
+    <input type="text" id="user" placeholder="Usuário" autofocus autocapitalize="off" autocorrect="off">
+    <input type="password" id="pw" placeholder="Senha de acesso">
+    <button onclick="tryUnlock()" id="btnEntrar">Entrar</button>
+    <div class="gate-error" id="err">Usuário ou senha incorretos.</div>
+    <div class="foot">Ainda não é assinante? <a href="/">Ver planos</a></div>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">01 · Resumo Executivo</div>
-    <h2>O que você precisa saber em 30 segundos</h2>
-    <div class="w-grid"><div class="w-card"><div class="k">O que aconteceu</div><div class="v">Pré-candidato ao governo do RJ visitou o Porto do Açu e defendeu agilidade em licenças e investimento em acesso.</div></div><div class="w-card"><div class="k">Onde</div><div class="v">Porto do Açu, São João da Barra — Norte Fluminense.</div></div><div class="w-card"><div class="k">Quando</div><div class="v">Semana de 23 a 29 de junho de 2026.</div></div><div class="w-card"><div class="k">Quem está envolvido</div><div class="v">Eduardo Paes (pré-candidato ao governo), lideranças municipais e empresariais da região.</div></div></div>
-    <div class="w-card" style="margin-top:1px;"><div class="k">Por que importa</div><div class="v" style="font-size:15px;">O Açu já responde por 40% do petróleo exportado pelo Brasil e R$16 bilhões/ano em movimentação. Visibilidade política em ativo desse porte historicamente acelera pautas de infraestrutura represadas.</div></div>
-  </div>
-</section>
+<div id="content" style="display:none"></div>
 
-<section>
-  <div class="wrap">
-    <div class="eyebrow">02 · Diagnóstico Estratégico</div>
-    <h2>Por que isso está acontecendo agora</h2>
-    <div class="diag-item"><h4>Por que ocorreu?</h4><p>Calendário pré-eleitoral favorece visitas a ativos estratégicos com grande repercussão econômica e midiática.</p></div><div class="diag-item"><h4>Quem ganha?</h4><p>Empresas com processos de licenciamento pendentes no complexo; São João da Barra, que reforça capital político em torno do porto.</p></div><div class="diag-item"><h4>Quem perde ou fica pressionado?</h4><p>Municípios vizinhos sem ativo de mesma visibilidade competem por menos atenção do Estado no curto prazo.</p></div><div class="diag-item"><h4>Próximos movimentos esperados</h4><p>Historicamente, esse tipo de agenda antecede anúncios de obras de acesso rodoviário e aceleração de licenças ambientais nos meses seguintes.</p></div>
-    <div class="disclaimer">⚠️ Esta seção é leitura analítica do CIM-RJ, construída a partir dos fatos confirmados acima — não são declarações oficiais das fontes citadas.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">03 · IRCO</div>
-    <h2>Índice de Relevância e Criticidade Operacional</h2>
-    <div class="irco-box">
-      <div class="irco-title">Eduardo Paes no Porto do Açu — aval político para expansão d</div>
-      <div class="irco-sub">METODOLOGIA CIM-RJ · 6 DIMENSÕES · ESCALA 0–100</div>
-      
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Econômico</span><span class="val">75</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:75%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Regional</span><span class="val">80</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:80%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Impacto Empresarial</span><span class="val">65</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:65%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Risco</span><span class="val">35</span></div>
-        <div class="gauge-track"><div class="gauge-fill risk" style="width:35%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Oportunidade</span><span class="val">70</span></div>
-        <div class="gauge-track"><div class="gauge-fill opp" style="width:70%"></div></div>
-      </div>
-      <div class="gauge">
-        <div class="gauge-head"><span class="lbl">Urgência</span><span class="val">55</span></div>
-        <div class="gauge-track"><div class="gauge-fill " style="width:55%"></div></div>
-      </div>
-      <div class="irco-score">
-        <div class="num">72</div>
-        <div class="lbl">IRCO GERAL /100<br>Classificação: MÉDIA-ALTA</div>
-      </div>
-    </div>
-    <div class="disclaimer">⚠️ Os 6 indicadores acima são a metodologia proprietária CIM-RJ (ponderação qualitativa do time editorial) — não são dados de mercado, e sim uma nota de leitura estratégica.</div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">04 · Impacto por Público</div>
-    <h2>O que isso significa pra cada perfil</h2>
-    <div class="pub-grid"><div class="pub-card" data-pub="acu-emp" onclick="togglePub('acu-emp')"><div class="tag">Empresários</div><p>Janela para acelerar processos de licenciamento pendentes junto ao Estado.</p></div><div class="pub-card" data-pub="acu-inv" onclick="togglePub('acu-inv')"><div class="tag">Investidores</div><p>Sinal de prioridade política — reduz incerteza regulatória de médio prazo.</p></div><div class="pub-card" data-pub="acu-pref" onclick="togglePub('acu-pref')"><div class="tag">Prefeituras</div><p>Oportunidade de pleitear investimento em infraestrutura de acesso regional.</p></div><div class="pub-card" data-pub="acu-agro" onclick="togglePub('acu-agro')"><div class="tag">Agronegócio</div><p>Impacto indireto — melhoria logística geral beneficia escoamento agrícola.</p></div><div class="pub-card" data-pub="acu-log" onclick="togglePub('acu-log')"><div class="tag">Logística</div><p>Alta relevância — acesso rodoviário e portuário é o cerne da pauta.</p></div><div class="pub-card" data-pub="acu-con" onclick="togglePub('acu-con')"><div class="tag">Construção Civil</div><p>Possível aumento de obras públicas de acesso nos próximos meses.</p></div><div class="pub-card" data-pub="acu-com" onclick="togglePub('acu-com')"><div class="tag">Comércio</div><p>Impacto indireto, via aumento populacional/econômico regional.</p></div><div class="pub-card" data-pub="acu-ind" onclick="togglePub('acu-ind')"><div class="tag">Indústrias</div><p>Facilita instalação de novas plantas dependentes de acesso ao complexo.</p></div><div class="pub-card" data-pub="acu-pop" onclick="togglePub('acu-pop')"><div class="tag">População</div><p>Mais empregos diretos e indiretos se investimentos avançarem.</p></div><div class="pub-detalhe" id="pubdet-acu-emp">
-      <h5>Empresários</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Empresas com processos de licenciamento no complexo aguardam análise há meses.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Burocracia estadual lenta para liberar licenças ambientais e de operação.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Usar a visibilidade política do momento para pleitear prioridade nos processos já protocolados.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-inv">
-      <h5>Investidores</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Incerteza sobre continuidade de investimentos em infraestrutura de acesso ao complexo.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Mudanças de governo podem alterar prioridades de investimento em infraestrutura regional.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Acompanhar se compromissos assumidos na visita se convertem em orçamento efetivo nos próximos meses.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-pref">
-      <h5>Prefeituras</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Municípios vizinhos ao Açu competem por atenção e recursos estaduais limitados.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Falta de poder de barganha individual frente ao Estado para reivindicar investimento.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Articular-se em bloco regional para reivindicar investimentos coordenados de acesso viário.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-agro">
-      <h5>Agronegócio</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Escoamento agrícola da região compete por infraestrutura viária com a carga do complexo portuário.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Estradas compartilhadas entre cargas industriais e agrícolas geram congestionamento e desgaste.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Defender, junto ao Estado, corredores viários dedicados que beneficiem também o escoamento agrícola.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-log">
-      <h5>Logística</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Acesso rodoviário ao complexo é apontado como principal gargalo logístico da região.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Congestionamento e desgaste de vias por alto volume de cargas pesadas.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Empresas de logística podem se posicionar cedo para operar rotas de acesso que venham a ser ampliadas.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-con">
-      <h5>Construção Civil</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Obras de acesso rodoviário represadas aguardam definição orçamentária do Estado.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Dependência de decisão política para liberar recursos de obras de infraestrutura viária.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Fornecedores de obras rodoviárias devem acompanhar de perto anúncios orçamentários nos próximos meses.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-com">
-      <h5>Comércio</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Comércio de São João da Barra já reflete o dinamismo econômico gerado pelo complexo.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Dependência excessiva de um único polo econômico deixa o comércio local vulnerável a ciclos do petróleo.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Diversificar o comércio local para não depender só do ciclo de investimentos do complexo portuário.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-ind">
-      <h5>Indústrias</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Indústrias que dependem de acesso rápido ao porto avaliam a região com cautela pela infraestrutura viária.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Incerteza sobre prazo de melhoria de acesso dificulta decisão de investimento industrial.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Antecipar-se com estudos de viabilidade para quando o acesso rodoviário for de fato ampliado.</p></div>
-    </div><div class="pub-detalhe" id="pubdet-acu-pop">
-      <h5>População</h5>
-      <div class="bloco"><div class="lbl">Situação atual</div><p>Parte da população da região já depende, direta ou indiretamente, de empregos ligados ao complexo.</p></div>
-      <div class="bloco"><div class="lbl">Dor de cabeça</div><p>Empregos concentrados em poucas grandes empresas geram vulnerabilidade a cortes e reestruturações.</p></div>
-      <div class="bloco"><div class="lbl">Caminho de avanço</div><p>Capacitação técnica local para reduzir dependência de mão de obra vinda de fora da região.</p></div>
-    </div></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">05 · Cenários</div>
-    <h2>Como isso pode evoluir</h2>
-    <div class="cen-row"><div class="cen-tag">Curto prazo</div><p>Repercussão política e cobrança pública por cumprimento de promessas de campanha.</p></div><div class="cen-row"><div class="cen-tag">Médio prazo</div><p>Possível anúncio formal de obras de acesso ou aceleração de licenças, caso a agenda se confirme.</p></div><div class="cen-row"><div class="cen-tag">Longo prazo</div><p>Consolidação do Açu como prioridade de infraestrutura estadual, independente do resultado eleitoral.</p></div>
-  </div>
-</section>
-
-<section style="border-bottom:none;">
-  <div class="wrap">
-    <div class="eyebrow">06 · Oportunidades</div>
-    <h2>O que fica em aberto pra quem chegar primeiro</h2>
-    <div class="opp-list"><div class="opp-item"><span class="ico">→</span> Empresas de consultoria em licenciamento ambiental podem se antecipar a uma leva de novos processos</div><div class="opp-item"><span class="ico">→</span> Fornecedores de obras de infraestrutura rodoviária devem monitorar editais nos próximos meses</div><div class="opp-item"><span class="ico">→</span> Empresas já instaladas no complexo ganham argumento de peso para acelerar pendências junto ao Estado</div></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="eyebrow">Riscos</div>
-    <h2>O que pode não se confirmar</h2>
-    <p style="font-size:15px;">Declarações de pré-campanha têm taxa de conversão em obra real historicamente inferior a 100% — o principal risco é o anúncio não se traduzir em investimento efetivo nos próximos meses.</p>
-  </div>
-</section>
-
-<section style="border-bottom:none;">
-  <div class="wrap">
-    <div class="eyebrow">Metodologia e Fontes</div>
-    <h2>Como validamos esta análise</h2>
-    
-    <div style="border:1px solid var(--line);background:var(--deep);border-radius:6px;padding:24px 28px;margin-top:16px;">
-      <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap;">
-        <span style="font-family:'Fraunces',serif;font-size:20px;color:var(--brass-bright);">★★★★☆</span>
-      </div>
-      <table style="width:100%;border-collapse:collapse;font-size:13.5px;">
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);width:140px;">Fonte primária</td><td style="padding:10px 0;">Rádio Manchete Rio (jun/2026)</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Fontes complementares</td><td style="padding:10px 0;">IBGE (dados de PIB per capita)</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Data de publicação</td><td style="padding:10px 0;">jun/2026</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Data de consulta</td><td style="padding:10px 0;">02/07/2026</td></tr>
-        <tr style="border-top:1px solid var(--line);"><td style="padding:10px 0;color:var(--muted);">Convergência</td><td style="padding:10px 0;">Dado de PIB per capita confirmado em fonte oficial (IBGE), nível A.</td></tr>
-      </table>
-      <div class="disclaimer" style="margin-top:18px;">⚠️ Declarações políticas de pré-campanha têm caráter de intenção, não de obra confirmada — tratar como sinal, não como certeza.</div>
-    </div>
-  </div>
-</section>
-
-<footer>CIM-RJ · Dossiê Executivo</footer>
-
-
-<script>
-  function togglePub(id){
-    document.querySelectorAll('.pub-detalhe').forEach(el => { if(el.id !== 'pubdet-'+id) el.classList.remove('show'); });
-    document.querySelectorAll('.pub-card').forEach(el => { if(el.dataset.pub !== id) el.classList.remove('active'); });
-    const det = document.getElementById('pubdet-'+id);
-    const card = document.querySelector('.pub-card[data-pub="'+id+'"]');
-    const open = det.classList.contains('show');
-    if(open){ det.classList.remove('show'); card.classList.remove('active'); }
-    else { det.classList.add('show'); card.classList.add('active'); }
-  }
-</script>
+<script src="/acesso.js" data-slug="dossie-acu"></script>
 </body>
 </html>
