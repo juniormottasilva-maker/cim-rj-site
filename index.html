@@ -198,6 +198,7 @@
           <a href="/indicadores" style="display:block;padding:10px 16px;white-space:nowrap;">Indicadores</a>
         </div>
       </div>
+      <a href="/radar-ao-vivo">Radar ao vivo</a>
       <a href="/radares">Radares</a>
       <a href="#amostra">Amostra</a>
       <a href="#assinar">Assinatura</a>
@@ -241,6 +242,21 @@
     </div>
   </div>
 </section>
+
+<section id="radar-ao-vivo-home" style="padding:56px 0;border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="eyebrow">Radar ao vivo · gratuito</div>
+    <h2 id="radarTitulo">O que a região está comprando agora.</h2>
+    <p class="section-lead">Licitações abertas nas 22 cidades, com valor, prazo e link oficial.</p>
+    <a class="btn-primary" href="/radar-ao-vivo" style="display:inline-block;margin-top:24px;">Abrir o radar →</a>
+  </div>
+</section>
+<script>
+  fetch('/dados/licitacoes.json').then(function(r){return r.json();}).then(function(d){
+    var n = d.itens.filter(function(i){return new Date(i.prazo + '-03:00') > new Date();}).length;
+    if(n > 1) document.getElementById('radarTitulo').textContent = n + ' licitações abertas na região agora.';
+  }).catch(function(){});
+</script>
 
 <section id="leitura-aberta-home" style="padding:56px 0;border-bottom:1px solid var(--line);">
   <div class="wrap">

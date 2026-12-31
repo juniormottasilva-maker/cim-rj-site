@@ -1,6 +1,7 @@
 /* Página "Radar ao vivo". Usa as cores e fontes de style.css. */
+.rv [hidden]{display:none!important;}
 .rv .wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
-.rv header{position:sticky;top:0;z-index:40;background:rgba(13,19,16,.94);border-bottom:1px solid var(--line);}
+.rv header{position:sticky;top:0;z-index:40;background:var(--ink);border-bottom:1px solid var(--line);}
 .rv header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px;}
 .rv h1,.rv h2,.rv h3,.rv .num{font-family:'Fraunces',serif;font-weight:600;}
 .rv .mono,.rv label,.rv select,.rv .btn{font-family:'IBM Plex Mono',monospace;}
@@ -63,7 +64,8 @@
   .rv .filtros{grid-template-columns:1fr 1fr;}
   .rv .filtros label:first-child{grid-column:1/-1;}
   .rv .item{grid-template-columns:1fr;}
-  .rv .item .lado{text-align:left;}
+  .rv .item .lado{order:-1;text-align:left;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;}
+  .rv .filtros label:last-child{grid-column:1/-1;}
   .rv .ind{grid-template-columns:1fr;gap:16px;}
 }
 @media(prefers-reduced-motion:reduce){.rv *{scroll-behavior:auto!important;}}

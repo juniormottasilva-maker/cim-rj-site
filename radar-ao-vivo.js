@@ -8,7 +8,15 @@
   const reais = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
   const curto = (v) => v >= 1e6 ? "R$ " + (v / 1e6).toLocaleString("pt-BR", { maximumFractionDigits: v >= 1e8 ? 0 : 1 }) + " mi" : reais(v);
   const simples = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  const frase = (s) => s === s.toUpperCase() ? s.charAt(0) + s.slice(1).toLowerCase() : s;
+  // textos em CAIXA ALTA viram frase normal, devolvendo a maiúscula de cidades e siglas
+  let nomes = [];
+  const frase = (s) => {
+    if (s !== s.toUpperCase()) return s;
+    let t = s.charAt(0) + s.slice(1).toLowerCase();
+    nomes.forEach((n) => { t = t.split(n.toLowerCase()).join(n); });
+    return t.replace(/\b(rj|mei|osc|sus|pnae|cnpj|epi|led|ubs|cras|creas|iff|srp)\b/g, (x) => x.toUpperCase());
+  };
+  const titulo = (s) => s !== s.toUpperCase() ? s : s.toLowerCase().replace(/[^\s.\-\/]+/g, (p) => /^(de|da|do|das|dos|e|a|o|em|para)$/.test(p) ? p : p.charAt(0).toUpperCase() + p.slice(1));
 
   const pegar = (u) => fetch(u, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
   pegar("/dados/indicadores.json").then((d) => d.itens.forEach((i) => {
@@ -23,6 +31,7 @@
   try { dados = await pegar("/dados/licitacoes.json"); }
   catch (e) { $("atual").textContent = "Não foi possível carregar o radar agora. Tente de novo em instantes."; $("atual").classList.add("velho"); return; }
 
+  nomes = dados.cidades.map((c) => c.nome);
   const agora = new Date(), feito = new Date(dados.atualizado_em);
   const itens = dados.itens.map((i) => ({ ...i, fim: quando(i.prazo) })).filter((i) => i.fim > agora);
   const velho = agora - feito > 1.5 * DIA;
@@ -69,7 +78,7 @@
   function botao(texto, url, cls) { const a = el("a", "btn " + cls, texto); a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; }
   function cartao(i) {
     const art = el("article", "item"), a = el("div"), l = el("div", "lado"), texto = frase(i.objeto), dias = Math.floor((new Date(chaveDia(i.fim)) - new Date(chaveDia(agora))) / DIA);
-    a.append(el("div", "onde mono", `${i.cidade} · ${i.categoria}`), el("h3", "", texto.length > 150 ? texto.slice(0, 150).replace(/\s\S*$/, "") + "…" : texto), el("div", "org", `${frase(i.orgao)} · ${i.modalidade}`));
+    a.append(el("div", "onde mono", `${i.cidade} · ${i.categoria}`), el("h3", "", texto.length > 150 ? texto.slice(0, 150).replace(/\s\S*$/, "") + "…" : texto), el("div", "org", `${titulo(i.orgao)} · ${i.modalidade}`));
     if (texto.length > 150) { const d = el("details"); d.append(el("summary", "", "Ler o objeto completo"), el("p", "", texto)); a.append(d); }
     const ac = el("div", "acoes"); ac.append(botao("Ver edital oficial", i.link, "cheio")); if (i.disputa) ac.append(botao("Portal da disputa", i.disputa, "")); a.append(ac);
     l.append(i.valor ? el("div", "num", reais(i.valor)) : el("div", "sem", "Valor não informado"),
