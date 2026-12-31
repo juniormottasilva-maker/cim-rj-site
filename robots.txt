@@ -16,4 +16,4 @@ Disallow: /checklist-prospeccao
 Disallow: /guia-licitacoes
 Disallow: /modelos-prontos
 
-Sitemap: https://cim-rj.com.br/sitemap.xml
+Sitemap: https://cim-rj-site.netlify.app/sitemap.xml
