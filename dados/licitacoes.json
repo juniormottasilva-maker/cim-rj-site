@@ -1,191 +1,163 @@
 {
- "atualizado_em": "2026-12-31T10:57-03:00",
+ "atualizado_em": "2027-01-01T13:38-03:00",
  "fonte": "Portal Nacional de Contratações Públicas (PNCP)",
  "cidades": [
   {
    "nome": "Campos dos Goytacazes",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 3
   },
   {
    "nome": "Macaé",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 16
   },
   {
    "nome": "São João da Barra",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 3
   },
   {
    "nome": "Quissamã",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 3
   },
   {
    "nome": "São Fidélis",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 1
   },
   {
    "nome": "Conceição de Macabu",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 6
   },
   {
    "nome": "Carapebus",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 1
   },
   {
    "nome": "Cardoso Moreira",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 0
   },
   {
    "nome": "São Francisco de Itabapoana",
    "regiao": "Norte",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 5
   },
   {
    "nome": "Itaperuna",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 2
   },
   {
    "nome": "Santo Antônio de Pádua",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 2
   },
   {
    "nome": "Bom Jesus do Itabapoana",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 1
   },
   {
    "nome": "Varre-Sai",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 6
   },
   {
    "nome": "Miracema",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
-   "abertas": 2
+   "ultima_consulta": "2027-01-01T13:38-03:00",
+   "abertas": 0
   },
   {
    "nome": "Cambuci",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 0
   },
   {
    "nome": "Aperibé",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 3
   },
   {
    "nome": "Itaocara",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 3
   },
   {
    "nome": "Natividade",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 0
   },
   {
    "nome": "Porciúncula",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 5
   },
   {
    "nome": "Laje do Muriaé",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 0
   },
   {
    "nome": "São José de Ubá",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 0
   },
   {
    "nome": "Italva",
    "regiao": "Noroeste",
    "consultado": true,
-   "ultima_consulta": "2026-12-31T10:57-03:00",
+   "ultima_consulta": "2027-01-01T13:38-03:00",
    "abertas": 0
   }
  ],
  "itens": [
-  {
-   "id": "29114121000146-1-000038/2025",
-   "cidade": "Miracema",
-   "regiao": "Noroeste",
-   "objeto": "CREDENCIAMENTO DE INTERESSADOS EM PRESTAR SERVIÇOS DE DESPACHANTE DOCUMENTALISTA VEICULAR",
-   "orgao": "MUNICIPIO DE MIRACEMA",
-   "modalidade": "Credenciamento",
-   "valor": 91400.0,
-   "publicado": "2025-12-01",
-   "prazo": "2026-12-31T23:59:59",
-   "categoria": "Serviços",
-   "link": "https://pncp.gov.br/app/editais/29114121000146/2025/38",
-   "disputa": "https://portal.licitanet.com.br/acesso-visitante/WkptamxwU24="
-  },
-  {
-   "id": "29114121000146-1-000029/2026",
-   "cidade": "Miracema",
-   "regiao": "Noroeste",
-   "objeto": "CREDENCIAMENTO DE LEILOEIROS INTERESSADOS PARA PRESTAÇÃO DE SERVIÇOS DE VENDA EM LEILÃO DE BENS INSERVÍVEIS, SUCATAS E VEÍCULOS DE PROPRIEDADE DO MUNICÍPIO DE MIRACEMA/RJ",
-   "orgao": "MUNICIPIO DE MIRACEMA",
-   "modalidade": "Credenciamento",
-   "valor": null,
-   "publicado": "2026-05-19",
-   "prazo": "2026-12-31T23:59:59",
-   "categoria": "Veículos e transporte",
-   "link": "https://pncp.gov.br/app/editais/29114121000146/2026/29",
-   "disputa": "https://licitanet.com.br/sessao/185927"
-  },
   {
    "id": "11389542000114-1-000033/2026",
    "cidade": "São Francisco de Itabapoana",
